@@ -10715,3 +10715,170 @@ console.log(solution([-5, -2, -9]));*/
 }
 console.log(solution([7]));*/
 
+/*function solution(s){
+    let reversed = "";
+    for(let ch of s){
+        reversed = ch + reversed;
+    }
+    return reversed;
+}
+console.log(solution("Hello"));*/
+
+/*function solution(numbers){
+    let sum = 0;
+    for(let num of numbers){
+        if(num % 2 === 0){
+            sum += num;
+        }
+    }
+    return sum;
+}
+console.log(solution([1, 2, 3, 4, 6]));*/
+
+/*function solution(numbers){
+    let largest = -Infinity;
+    for(let num of numbers){
+        largest = Math.max(largest, num);
+    }
+    return largest;
+}
+console.log(solution([3, 7, 2, 9, 4]));*/
+
+/*function solution(s){
+    vowels = "aieuo";
+    s = s.toLowerCase();
+    let count = 0;
+    for(let ch of s){
+        if(vowels.includes(ch)){
+            count++;
+        }
+    }
+    return count;
+}
+console.log(solution("javascript"));*/
+
+/*function solution(n){
+    let answer = [];
+    for(let i = 1; i <= n; i++){
+        if(i % 3 === 0 && i % 5 === 0){
+            answer.push("FizzBuzz");
+        }
+        else if(i % 3 === 0){
+            answer.push("Fizz");
+        } else if(i % 5 === 0){
+            answer.push("Buzz");
+        } else {
+            answer.push(i);
+        }
+    }
+    return answer;
+}
+console.log(solution(5));*/
+
+/*function solution(numbers){
+    let unique = [];
+    for(let num of numbers){
+        if(!unique.includes(num)){
+            unique.push(num);
+        }
+    }
+    return unique;
+}
+console.log(solution([1, 2, 2, 3, 4, 4]));*/
+
+/*function solution(s){
+    s = s.toLowerCase().replace(/[^a-z0-9]/g, "");
+    left = 0;
+    right = s.length - 1;
+    while(left < right){
+        if(s[left] !== s[right]){
+            return false;
+        }
+        left++;
+        right--;
+    }
+    return true;
+}
+console.log(solution("A man a plan a canal Panama"));*/
+
+/*function solution(s){
+    s = s.toLowerCase().replace(/[^a-z0-9]/g, "");
+    let palindrome = s.split("").reverse().join("");
+    return s === palindrome;
+}
+console.log(solution("A man a plan a canal Panama"));*/
+
+/*function solution(numbers, target){
+    let seen = [];
+    for(let num of numbers){
+        let compliment = target - num;
+        if(!seen.includes(compliment)){
+            seen.push(num);
+        } else {
+            return true;
+        }
+    }
+    return false;
+}
+console.log(solution([2, 7, 11, 15], 9));*/
+
+/*function solution(s){
+    let count = {};
+    for(let ch of s){
+        count[ch] = (count[ch] || 0) + 1;
+    }
+    for(let ch of s){
+        if(count[ch] === 1){
+            return ch;
+        }
+    }
+    return "_";
+}
+console.log(solution("aabbcdd"));*/
+
+/*function solution(numbers, k) {
+    let sum = 0;
+    for(let i = 0; i < k; i++){
+        sum += numbers[i];
+    }
+    let max = sum;
+    for(let i = k; i < numbers.length; i++){
+        sum = sum - numbers[i-k] + numbers[i];
+        max = Math.max(max, sum);
+    }
+    return max;
+}
+console.log(solution([2, 1, 5, 1, 3, 2], 3));*/
+
+/*function solution(s) {
+    let seen = new Set();
+    let left = 0;
+    let max = 0;
+    for(let right = 0; right < s.length; right++){
+        while(seen.has(s[right])){
+            seen.delete(s[left]);
+            left++;
+        }
+        seen.add(s[right]);
+        max = Math.max(max, right - left + 1);
+    }
+    return max;
+}
+console.log(solution("abcabcbb"));*/
+
+/*function solution(numbers, target){
+    let left = 0;
+    let sum = 0;
+    let min = Infinity;
+    for(let right = 0; right < numbers.length; right++){
+        sum += numbers[right];
+        while(sum >= target){
+            min = Math.min(min, right - left + 1);
+            sum -= numbers[left];
+            left++;
+        }
+    }
+    return min === Infinity?0:min;
+}
+console.log(solution([2, 3, 1, 2, 4, 3], 7));*/
+
