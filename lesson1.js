@@ -13453,3 +13453,24 @@ console.log(solution("silent", "listen"));*/
 }
 console.log(solution("abcabcbb"));*/
 
+/*function solution(commands){
+    let countls = 0;
+    let countcp = 0;
+    let countmv = 0;
+    for(let s of commands){
+            if(s !== "ls" && s !== "cp" && s !== "mv"){
+                let index = Number(s.slice(1)) - 1;
+                s = commands[index];
+            }
+            if(s === "ls"){
+                countls++;
+            } else if(s === "cp"){
+                countcp++;
+            } else if(s === "mv"){
+                countmv++;
+            }
+    }
+    return [countcp, countls, countmv];
+}
+console.log(solution(["ls", "cp", "!1", "mv", "!2"]));*/
+
