@@ -13250,3 +13250,144 @@ console.log(solution([3, 5, 2]));*/
 }
 console.log(solution([1,0,0,1,1], ["L","C2","L","C4"]));*/
 
+/*function solution(numbers, target) {
+    let seen = {};
+    for(let i = 0; i < numbers.length; i++){
+        let num = numbers[i];
+        let complement = target - num;
+        if(seen[complement] !== undefined){
+            return[seen[complement], i];
+        }
+        seen[num] = i;
+    }
+    return [];
+}
+console.log(solution([2, 7, 11, 15], 9));*/
+
+/*function solution(s) {
+    const pairs = {
+        "(":")",
+        "{":"}",
+        "[":"]"
+    };
+    let stack = [];
+    for(let ch of s){
+        if(ch === "(" || ch === "{" || ch === "["){
+            stack.push(ch);
+        } else {
+            if(stack.length === 0){
+                return false;
+            }
+            let last = stack.pop();
+            if(ch !== pairs[last]){
+                return false;
+            }
+        }
+    }
+    return stack.length === 0;
+}
+console.log(solution("([{}])"));*/
+
+/*function solution(s){
+    let answer = "";
+    for(let ch of s){
+        answer = ch + answer;
+    }
+    return answer;
+}
+console.log(solution("answer"));*/
+
+/*function solution(numbers){
+    let sum = 0;
+    for(let num of numbers){
+        if(num % 2 === 0){
+            sum += num;
+        }
+    }
+    return sum;
+}
+console.log(solution([1, 2, 3, 4, 6]));*/
+
+/*function solution(numbers){
+    let answer = 0;
+    for(let num of numbers){
+        if(num > answer){
+            answer = num;
+        }
+    }
+    return answer;
+}
+console.log(solution([3, 7, 2, 9, 4]));*/
+
+/*function solution(s){
+    let count = 0;
+    let vowels = "aiueo";
+    for(let ch of s){
+        if(vowels.includes(ch)){
+            count++;
+        }
+    }
+    return count;
+}
+console.log(solution("javascript"));*/
+
+/*function solution(n){
+    let answer = [];
+    for(let i = 1; i <= n; i++){
+        if(i % 15 === 0){
+            answer.push("FizzBuzz");
+        } else if(i % 5 === 0){
+            answer.push("Buzz");
+        } else if(i % 3 === 0){
+            answer.push("Fizz");
+        } else {
+            answer.push(i);
+        }
+    }
+    return answer;
+}
+console.log(solution(15));*/
+
+/*function solution(numbers){
+    let answer = [];
+    for(let num of numbers){
+        if(!answer.includes(num)){
+            answer.push(num);
+        }
+    }
+    return answer;
+}
+console.log(solution([1, 2, 2, 3, 4, 4]));*/
+
+/*function solution(s){
+    s = s.toLowerCase().replace(/[^a-z0-9]/g, "");
+    rev = s.split("").reverse().join("");
+    let left = 0;
+    let right = s.length - 1;
+    while(left <= right){
+        if(s[left] === s[right]){
+            left++;
+            right--;
+        } else {
+            return false;
+        }
+    }
+    return true;
+}
+console.log(solution("A man a plan a canal Panama"));*/
+
+/*function solution(numbers, target){
+    let seen = [];
+    for(let num of numbers){
+        let complement = target - num;
+        if(seen.includes(complement)){
+            return true;
+        }
+        seen.push(num);
+    }
+    return false;
+}
+console.log(solution([2, 7, 11, 15], 9));*/
+
+
+
