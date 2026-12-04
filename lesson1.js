@@ -13389,5 +13389,67 @@ console.log(solution("A man a plan a canal Panama"));*/
 }
 console.log(solution([2, 7, 11, 15], 9));*/
 
+/*function solution(numbers, target){
+    let seen = {};
+    for(let i = 0; i < numbers.length; i++){
+        let num = numbers[i];
+        let complement = target - num;
+        if(seen[complement] !== undefined){
+            return [seen[complement], i];
+        }
+        seen[num] = i;
+    }
+    return [];
+}
+console.log(solution([2, 7, 11, 15], 9));*/
 
+/*function solution(s){
+    let count = {};
+    for(let ch of s){
+        count[ch] = (count[ch] || 0) + 1;
+    }
+    for(let ch of s){
+        if(count[ch] === 1){
+            return ch;
+        }
+    }
+    return "_";
+}
+console.log(solution("aabbcdd"));*/
+
+/*function solution(s, t){
+    if(s.length !== t.length){
+        return false;
+    }
+    let seen = {};
+    for(let ch of s){
+        seen[ch] = (seen[ch] || 0) + 1;
+    }
+    for(let ch of t){
+        if(seen[ch]){
+            seen[ch]--;
+        } else {
+            return false;
+        }
+    }
+    return true;
+}
+console.log(solution("silent", "listen"));*/
+
+/*function solution(s){
+    let seen = new Set();
+    let left = 0;
+    let longest = 0;
+    for(let right = 0; right < s.length; right++){
+        while(seen.has(s[right])){
+            seen.delete(s[left]);
+            left++;
+        }
+        seen.add(s[right]);
+        let length = right - left + 1;
+        longest = Math.max(longest, length);
+    }
+    return longest;
+}
+console.log(solution("abcabcbb"));*/
 
